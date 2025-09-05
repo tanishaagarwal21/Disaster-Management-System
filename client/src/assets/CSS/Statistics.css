@@ -1,0 +1,227 @@
+/* Modern Professional Statistics Cards */
+.statis {
+    padding: var(--spacing-xl) 0;
+    margin: 0 auto;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.statis .box {
+    position: relative;
+    min-width: 280px;
+    min-height: 140px;
+    overflow: hidden;
+    border-radius: var(--radius-2xl);
+    display: inline-block;
+    margin: 0.75rem;
+    padding: 1.5rem;
+    color: var(--text-white);
+    background: linear-gradient(135deg, #475569 0%, #64748b 100%);
+    box-shadow: var(--shadow-xl);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.statis .box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-info);
+    transition: all 0.3s ease;
+}
+
+.statis .box:hover {
+    transform: translateY(-8px);
+    background: linear-gradient(135deg, #3182ce 0%, #4299e1 100%);
+    box-shadow: var(--shadow-2xl);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.statis .box:hover::before {
+    height: 6px;
+    background: var(--gradient-success);
+}
+
+.statis .box:hover .lead {
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Card Content Styling */
+
+
+.lead {
+    font-size: 3rem;
+    font-weight: 800;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    margin: 0;
+    line-height: 1;
+    color: var(--text-white);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-top: 0.75rem;
+    margin-bottom: 0;
+    font-family: 'Inter', sans-serif;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+}
+
+.statis .box h3:after {
+    content: "";
+    height: 2px;
+    width: 60%;
+    margin: 0.5rem auto 0;
+    background: rgba(255, 255, 255, 0.3);
+    display: block;
+    border-radius: var(--radius-full);
+    transition: all 0.3s ease;
+}
+
+.statis .box:hover h3:after {
+    width: 80%;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+
+/* Card Variants for Different Statistics */
+.statis .box.incidents {
+    background: linear-gradient(135deg, #e53e3e 0%, #fc8181 100%);
+}
+
+.statis .box.incidents::before {
+    background: var(--gradient-danger);
+}
+
+.statis .box.communities {
+    background: linear-gradient(135deg, #805ad5 0%, #b794f6 100%);
+}
+
+.statis .box.communities::before {
+    background: var(--gradient-secondary);
+}
+
+.statis .box.donations {
+    background: linear-gradient(135deg, #38a169 0%, #68d391 100%);
+}
+
+.statis .box.donations::before {
+    background: var(--gradient-success);
+}
+
+.statis .box.people {
+    background: linear-gradient(135deg, #319795 0%, #4fd1c7 100%);
+}
+
+.statis .box.people::before {
+    background: linear-gradient(135deg, #4fd1c7 0%, #81e6d9 100%);
+}
+
+.statis .box.volunteers {
+    background: linear-gradient(135deg, #dd6b20 0%, #f6ad55 100%);
+}
+
+.statis .box.volunteers::before {
+    background: var(--gradient-warning);
+}
+
+/* Modern Responsive Grid */
+.statis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    padding: var(--spacing-xl);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.column {
+    box-sizing: border-box;
+}
+
+.row {
+    display: contents;
+}
+  
+
+  
+/* Loading Animation for Statistics */
+.statis .box.loading {
+    background: linear-gradient(90deg, #f0f2f5 25%, #e4e6ea 50%, #f0f2f5 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+.statis .box.loading .lead {
+    background: linear-gradient(90deg, #e4e6ea 25%, #f0f2f5 50%, #e4e6ea 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    color: transparent;
+    border-radius: 4px;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .statis {
+        grid-template-columns: 1fr;
+        padding: var(--spacing-md);
+        gap: 1rem;
+    }
+    
+    .statis .box {
+        min-width: auto;
+        margin: 0;
+        padding: 1.25rem;
+    }
+    
+    .lead {
+        font-size: 2.5rem;
+    }
+    
+    h3 {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .statis {
+        padding: var(--spacing-sm);
+    }
+    
+    .statis .box {
+        padding: 1rem;
+        min-height: 120px;
+    }
+    
+    .lead {
+        font-size: 2rem;
+    }
+    
+    h3 {
+        font-size: 0.85rem;
+        margin-top: 0.5rem;
+    }
+}

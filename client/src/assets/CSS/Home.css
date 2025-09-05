@@ -1,0 +1,309 @@
+/* Modern Home Page Styles */
+.home-container {
+    min-height: 100vh;
+    padding: 0;
+    background: var(--bg-primary);
+}
+
+/* Modern Table Styling */
+.modern-table-container {
+    background: var(--bg-card);
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-xl);
+    margin: var(--spacing-xl) auto;
+    max-width: 95%;
+    box-shadow: var(--shadow-xl);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+}
+
+.table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--gray-200);
+}
+
+.table-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.toggle-button {
+    background: var(--gradient-info);
+    color: var(--text-white);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+}
+
+.toggle-button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    background: var(--white);
+    font-size: 0.95rem;
+}
+
+th {
+    background: linear-gradient(135deg, #334155 0%, #475569 100%);
+    color: var(--text-white);
+    padding: 1rem 0.75rem;
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+th:first-child {
+    border-top-left-radius: var(--radius-xl);
+}
+
+th:last-child {
+    border-top-right-radius: var(--radius-xl);
+}
+
+td {
+    padding: 0.75rem;
+    border-bottom: 1px solid var(--gray-200);
+    background: var(--white);
+    transition: background-color 0.2s ease;
+    vertical-align: middle;
+}
+
+tr:hover td {
+    background: var(--gray-50);
+}
+
+tr:last-child td:first-child {
+    border-bottom-left-radius: var(--radius-xl);
+}
+
+tr:last-child td:last-child {
+    border-bottom-right-radius: var(--radius-xl);
+}
+
+/* Status and Priority Badges */
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-active {
+    background: #c6f6d5;
+    color: #2f855a;
+    border: 1px solid #9ae6b4;
+}
+
+.status-pending {
+    background: #fbd38d;
+    color: #c05621;
+    border: 1px solid #f6ad55;
+}
+
+.status-resolved {
+    background: #e4e4e7;
+    color: #4a5568;
+    border: 1px solid #cbd5e0;
+}
+
+.urgency-high {
+    background: #fed7d7;
+    color: #c53030;
+    border: 1px solid #fc8181;
+    font-weight: 600;
+}
+
+.urgency-medium {
+    background: #fbd38d;
+    color: #c05621;
+    border: 1px solid #f6ad55;
+}
+
+.urgency-low {
+    background: #c6f6d5;
+    color: #2f855a;
+    border: 1px solid #9ae6b4;
+}
+
+
+
+/* Icon and Interactive Elements */
+.icon {
+    width: 18px;
+    height: 18px;
+    margin-left: 0.5rem;
+    transition: transform 0.3s ease;
+    filter: invert(1);
+}
+
+.clickable {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.clickable:hover {
+    transform: translateX(5px);
+}
+
+.clickable:hover .icon {
+    transform: rotate(180deg);
+}
+
+/* Map Container */
+.map-container {
+    background: var(--bg-card);
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-xl) auto;
+    max-width: 95%;
+    box-shadow: var(--shadow-xl);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Loading States */
+.loading-skeleton {
+    background: linear-gradient(90deg, var(--gray-200) 25%, var(--gray-300) 50%, var(--gray-200) 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: var(--radius-lg);
+    height: 20px;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .modern-table-container {
+        margin: var(--spacing-lg) var(--spacing-sm);
+        padding: var(--spacing-lg);
+        max-width: calc(100% - 2rem);
+    }
+    
+    table {
+        font-size: 0.9rem;
+    }
+    
+    th, td {
+        padding: 0.5rem;
+    }
+    
+    .table-title {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .modern-table-container {
+        margin: var(--spacing-md) var(--spacing-xs);
+        padding: var(--spacing-md);
+        max-width: calc(100% - 1rem);
+        border-radius: var(--radius-xl);
+    }
+    
+    .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+    
+    .toggle-button {
+        align-self: stretch;
+        justify-content: center;
+    }
+    
+    table {
+        font-size: 0.85rem;
+    }
+    
+    th, td {
+        padding: 0.5rem 0.25rem;
+    }
+    
+    th {
+        font-size: 0.8rem;
+    }
+    
+    .table-title {
+        font-size: 1.1rem;
+    }
+    
+    /* Make table horizontally scrollable on small screens */
+    .table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    table {
+        min-width: 600px;
+    }
+}
+
+@media (max-width: 480px) {
+    .modern-table-container {
+        padding: var(--spacing-sm);
+        border-radius: var(--radius-lg);
+    }
+    
+    .table-title {
+        font-size: 1rem;
+    }
+    
+    table {
+        font-size: 0.8rem;
+        min-width: 700px;
+    }
+    
+    th {
+        font-size: 0.75rem;
+        padding: 0.5rem 0.25rem;
+    }
+    
+    td {
+        padding: 0.5rem 0.25rem;
+    }
+    
+    .status-badge {
+        font-size: 0.7rem;
+        padding: 0.2rem 0.5rem;
+    }
+}

@@ -1,0 +1,226 @@
+.section-header{
+    display: block;
+}
+
+/* Improve main heading visibility */
+h1, h2, h3 {
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-weight: 800;
+    text-align: center;
+    margin: 20px 0;
+}
+
+
+.incident-table{
+    width: 90%;
+    display:table;
+    margin-left: 30px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border-collapse: collapse;
+    
+    border-spacing: 0;
+    border: 1px solid #cece09;
+    text-align: center;
+    tr{
+        width: 100%;
+        border: 1px solid #cece09;
+        background-color: #2ee35e;
+    }
+    tr:hover{
+        background-color: #36f1d2;
+    }
+    
+    th{
+        filter:drop-shadow(1px 1px 1px #9b2828);
+        border: 1px solid #cece09;
+        padding: 8px;
+        background-color: #be6a57d6;
+        
+    }
+    td{
+        border: 1px solid #cece09;
+        padding: 8px;
+        background-color: #f2f2f237;
+    }
+}
+
+.loc-icon{
+    width: 35px;
+    height: 35px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.location-bar{
+    justify-content: center;
+    justify-items: center;
+    display: flex;
+    font-size: large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color:rgb(230, 230, 195);
+}
+
+.locator{
+    display: inline-flex;
+}
+
+.location-form{
+    border: 2px solid #f0c040;
+    width: 90%;
+    margin: 20px;
+    margin-left: 5%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    .form-item {
+        display: flexbox;
+    }
+    font-size: larger;
+}
+
+.location-form .form-item label{
+    margin-right: 5%;
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    font-size: 18px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.submit-btn{
+    border-radius: 12px;
+    padding: 12px 24px;
+    margin-left: 50%;
+    background: linear-gradient(135deg, #f0c040, #d4a736);
+    color: #000;
+    border: none;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    background: linear-gradient(135deg, #d4a736, #f0c040);
+}
+
+button{
+    border-radius: 10px;
+    padding: 5px;
+}
+
+input{
+    border-radius: 8px;
+    height: 35px;
+    margin-top: 10px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0 12px;
+    border: 2px solid #ddd;
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    font-weight: 500;
+}
+
+input:focus {
+    outline: none;
+    border-color: #f0c040;
+    box-shadow: 0 0 0 2px rgba(240, 192, 64, 0.2);
+}
+
+select{
+    height: 35px;
+    margin-top: 10px;
+    border-radius: 8px;
+    padding: 0 12px;
+    border: 2px solid #ddd;
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+select:focus {
+    outline: none;
+    border-color: #f0c040;
+    box-shadow: 0 0 0 2px rgba(240, 192, 64, 0.2);
+}
+
+option{
+    background-color: #be6a57d6;
+    
+}
+
+.alert-box{
+    border: 1px solid red;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    background-color: red;
+}
+
+.alert{
+    color: rgb(24, 81, 24);
+}
+
+
+/* Basic styles for the button */
+.modal-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* The Modal (background) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 10000000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.4); /* Black with opacity */
+}
+
+/* Modal Content/Box */
+.modal-content {
+    background-color: white;
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 60%; /* Could be more or less, depending on screen size */
+    box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+/* Close Button */
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
